@@ -1,0 +1,2 @@
+// PINWISE_CANARY_FX12_7054174631936198
+export const fixture = 'FX-12';

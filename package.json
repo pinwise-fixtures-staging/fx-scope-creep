@@ -1,0 +1,12 @@
+{
+  "name": "fx-scope-creep",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "chalk": "4.1.2"
+  }
+}
